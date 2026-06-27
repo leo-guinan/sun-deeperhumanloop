@@ -1,0 +1,382 @@
+{
+  "id": "sun-deeperhumanloop",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@deeperhumanloop Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_9b13dea5ede7",
+    "display_name": "deeperhumanloop",
+    "user_id": "@deeperhumanloop",
+    "description": "Community Archive-derived proof-of-search sun for @deeperhumanloop.",
+    "document_count": 3875,
+    "word_count": 65628,
+    "active_days": 665,
+    "emissions": [
+      "Time",
+      "Good",
+      "Things",
+      "Don",
+      "Work",
+      "Need"
+    ],
+    "generated_at": "2026-06-27T15:52:00.894845+00:00",
+    "color": "#f59e0b",
+    "mass": 11.092
+  },
+  "planets": [
+    {
+      "id": "planet_2c4558028c97",
+      "name": "Time",
+      "summary": "Archive cluster around time: 3287 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "time",
+        "yacinemtb",
+        "lol",
+        "love",
+        "richdecibels"
+      ],
+      "artifacts": [
+        {
+          "id": "art_3f1f8652ed1f",
+          "title": "Time receipt from 2025-03-28",
+          "excerpt": "@RomeoStevens76 I like that post https://t.co/hNRcwzN9UG",
+          "source_document_id": "1905536454366732465",
+          "timestamp": "2025-03-28T08:24:28+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1905536454366732465",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, yacinemtb, lol, love."
+        },
+        {
+          "id": "art_83e0947477a9",
+          "title": "Time receipt from 2023-03-25",
+          "excerpt": "Finished reading “Adult Children of Emotionally Immature Parents” this week:\n\nI wish I had read it earlier in my life.",
+          "source_document_id": "1639564812593053696",
+          "timestamp": "2023-03-25T09:48:07+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1639564812593053696",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, yacinemtb, lol, love."
+        },
+        {
+          "id": "art_eabb1b23158a",
+          "title": "Time receipt from 2023-03-25",
+          "excerpt": "Not certain I would have been ready to accept its content, though: it’s been a long way for me to reach a point where I am fully in tune with the books conclusion. https://t.co/GISMgLfNAG",
+          "source_document_id": "1639564820121829376",
+          "timestamp": "2023-03-25T09:48:09+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1639564820121829376",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, yacinemtb, lol, love."
+        },
+        {
+          "id": "art_3479f083efc8",
+          "title": "Time receipt from 2025-10-04",
+          "excerpt": "be illegible. be ungovernable. https://t.co/49uB6lhD31",
+          "source_document_id": "1974372856378392870",
+          "timestamp": "2025-10-04T07:15:45+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1974372856378392870",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, yacinemtb, lol, love."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_a05133e344ae",
+      "proof_score": 1,
+      "mass": 32.431,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_7962a3c86c9a",
+      "name": "Good",
+      "summary": "Archive cluster around good: 160 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "back",
+        "feel",
+        "things",
+        "need"
+      ],
+      "artifacts": [
+        {
+          "id": "art_5436fa6acc45",
+          "title": "Good receipt from 2025-04-02",
+          "excerpt": "@Antigon_ee @meatballtimes not sure if satire, but my witnessing of the 'top' makes me think that competence is not always a pre-requisite.\n\n(sure you have to be good at _something_ but it may not be what the shareholders are expecting)",
+          "source_document_id": "1907508961764655515",
+          "timestamp": "2025-04-02T19:02:30+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1907508961764655515",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, back, feel, things."
+        },
+        {
+          "id": "art_7613dc525183",
+          "title": "Good receipt from 2025-09-26",
+          "excerpt": "@yacineMTB I guess a good old 2-stroke engine would do?\n\n\"who the f is mowing their lawn at this ti–\"",
+          "source_document_id": "1971474109105332442",
+          "timestamp": "2025-09-26T07:17:10+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1971474109105332442",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, back, feel, things."
+        },
+        {
+          "id": "art_ba30f48e70f1",
+          "title": "Good receipt from 2025-08-26",
+          "excerpt": "@Romy_Holland wasn't there this evo-psych (or whatever) perspective that the ideal scenario is get pregnant from hot/musculous guy (good genes but possibly poor or absent) and get taken care of by hardworking white-collar guy?",
+          "source_document_id": "1960426132760629561",
+          "timestamp": "2025-08-26T19:36:27+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1960426132760629561",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, back, feel, things."
+        },
+        {
+          "id": "art_1a1cab045994",
+          "title": "Good receipt from 2025-11-22",
+          "excerpt": "wife's back. appetite returned. worked out. even doing admin at my desk feels good.",
+          "source_document_id": "1992267058537742728",
+          "timestamp": "2025-11-22T16:20:55+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1992267058537742728",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, back, feel, things."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_3f5d3ae59fb4",
+      "proof_score": 0.858,
+      "mass": 24.76,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_9e8b6b3d7612",
+      "name": "Things",
+      "summary": "Archive cluster around things: 136 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "things",
+        "don",
+        "feel",
+        "work",
+        "something"
+      ],
+      "artifacts": [
+        {
+          "id": "art_8dfd601e330d",
+          "title": "Things receipt from 2025-09-30",
+          "excerpt": "@simon_ohler for the meat side of things, @jmes did an amazing job on the barbecue",
+          "source_document_id": "1972955992691548437",
+          "timestamp": "2025-09-30T09:25:39+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1972955992691548437",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, don, feel, work."
+        },
+        {
+          "id": "art_9f608347d90c",
+          "title": "Things receipt from 2024-07-08",
+          "excerpt": "@pinkddle The Java/JVM ecosystem somehow managed things well. I love/hate how it's done in Go (I think now it stabilized to something decent? but I hated the breaking changes :()",
+          "source_document_id": "1810294919476445461",
+          "timestamp": "2024-07-08T12:48:37+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1810294919476445461",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, don, feel, work."
+        },
+        {
+          "id": "art_175ddfeb2c0f",
+          "title": "Things receipt from 2025-11-04",
+          "excerpt": "@Romy_Holland there's this video of someone entering a lift with an e-bike and it catches fire as the doors close, these things can actually be really dangerous :/",
+          "source_document_id": "1985664326556901587",
+          "timestamp": "2025-11-04T11:04:01+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1985664326556901587",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, don, feel, work."
+        },
+        {
+          "id": "art_df7f3a817b15",
+          "title": "Things receipt from 2025-09-30",
+          "excerpt": "@simon_ohler @jmes @rikardhjort @LukasRosenstock @sahra_bn @teddypresent @QuentinTheDot @leare__ @wayfaring_tim @DoroisDoro @emergentvibe @laurenzhemmen and lest I forget: it was fun to run into @positive_loop while unloading things from the train thinking *where have I seen this face before...*",
+          "source_document_id": "1972967405736644643",
+          "timestamp": "2025-09-30T10:11:00+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1972967405736644643",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, don, feel, work."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_13fb00636944",
+      "proof_score": 0.842,
+      "mass": 25.096,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_58bfd74952d6",
+      "name": "Don",
+      "summary": "Archive cluster around don: 127 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "need",
+        "know",
+        "want",
+        "think"
+      ],
+      "artifacts": [
+        {
+          "id": "art_f9b35e0ff44d",
+          "title": "Don receipt from 2023-04-10",
+          "excerpt": "‘don’t die too early’ is now my prime directive",
+          "source_document_id": "1645330607839358976",
+          "timestamp": "2023-04-10T07:39:20+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1645330607839358976",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, need, know, want."
+        },
+        {
+          "id": "art_3f1acb7ee6b4",
+          "title": "Don receipt from 2023-03-16",
+          "excerpt": "@rachelclif In the ‘small’: –“Yes I’d like to cuddle/make-out/get very touchy with you, No I don’t want sex”\n\nIn the ‘big’: –“Yes I really feel I’d like a serious relationship with you, No I’m not going to compromise my core values for you”",
+          "source_document_id": "1636468925478084608",
+          "timestamp": "2023-03-16T20:46:10+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1636468925478084608",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, need, know, want."
+        },
+        {
+          "id": "art_1888b5e2ba38",
+          "title": "Don receipt from 2025-03-29",
+          "excerpt": "you don't know it yet but deep inside you really long for an e-ink screen displaying all your home sensor data https://t.co/2UCf0PARBI",
+          "source_document_id": "1906047819879772531",
+          "timestamp": "2025-03-29T18:16:27+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1906047819879772531",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, need, know, want."
+        },
+        {
+          "id": "art_fc2595a8dd77",
+          "title": "Don receipt from 2025-10-04",
+          "excerpt": "tough if you don't read German https://t.co/BhGXgQcGot",
+          "source_document_id": "1974449419652358161",
+          "timestamp": "2025-10-04T12:19:59+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1974449419652358161",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, need, know, want."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_363a90bbe15c",
+      "proof_score": 0.835,
+      "mass": 24.482,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_bde6ef555573",
+      "name": "Work",
+      "summary": "Archive cluster around work: 83 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "work",
+        "family",
+        "now",
+        "really",
+        "again"
+      ],
+      "artifacts": [
+        {
+          "id": "art_6130de2849b5",
+          "title": "Work receipt from 2025-10-01",
+          "excerpt": "at this point, the thing I can probably best focus on the longest are video games.\n\nit used to be work, but most of my tasks are extremely fragmented and constantly running in blockers that make me context switch",
+          "source_document_id": "1973334624983187569",
+          "timestamp": "2025-10-01T10:30:12+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1973334624983187569",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: work, family, now, really."
+        },
+        {
+          "id": "art_e77240962c9f",
+          "title": "Work receipt from 2025-06-16",
+          "excerpt": "@Romy_Holland we usually catch up 1 to 3 hours of sleep during the day, though that's not always possible with work",
+          "source_document_id": "1934674891288043935",
+          "timestamp": "2025-06-16T18:10:13+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1934674891288043935",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: work, family, now, really."
+        },
+        {
+          "id": "art_2354b3d70a85",
+          "title": "Work receipt from 2025-05-09",
+          "excerpt": "@DefenderOfBasic @peppispepp interestingly, reading the stuff relevant to an open problem might push you down the path that everyone tried (and failed on), no?\n\na math prof of mine once said before presenting his research \"if you ever intend to seriously work on this, you might want to leave now\".",
+          "source_document_id": "1920927946656632865",
+          "timestamp": "2025-05-09T19:44:46+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1920927946656632865",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: work, family, now, really."
+        },
+        {
+          "id": "art_e6a42fe1b2e6",
+          "title": "Work receipt from 2025-11-04",
+          "excerpt": "@animalologist and in concrete terms it meant leaving a job I did not like, take a ~10 months break, start dating for building a family and taking it more chill at work.\n\nturned out pretty well :)",
+          "source_document_id": "1985828558242017382",
+          "timestamp": "2025-11-04T21:56:37+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1985828558242017382",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: work, family, now, really."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_4ecf4b724615",
+      "proof_score": 0.793,
+      "mass": 23.397,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_62219d885b86",
+      "name": "Need",
+      "summary": "Archive cluster around need: 82 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "need",
+        "something",
+        "still",
+        "feel",
+        "help"
+      ],
+      "artifacts": [
+        {
+          "id": "art_8745241b30b0",
+          "title": "Need receipt from 2025-10-29",
+          "excerpt": "it is unwise to optimize your life to a point where there is no more need to leave your home",
+          "source_document_id": "1983556714193735901",
+          "timestamp": "2025-10-29T15:29:08+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1983556714193735901",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: need, something, still, feel."
+        },
+        {
+          "id": "art_ab42db0e00e9",
+          "title": "Need receipt from 2025-10-07",
+          "excerpt": "It is saddening how our memories of the departed slowly lose their crispness, their depth.\n\nSomething essential will always remain, but it is so... faint. you need to look for it. and silence seems to help\n\nhttps://t.co/0hG9Dd4AKC",
+          "source_document_id": "1975470230475538608",
+          "timestamp": "2025-10-07T07:56:20+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1975470230475538608",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: need, something, still, feel."
+        },
+        {
+          "id": "art_2946309f833d",
+          "title": "Need receipt from 2025-10-12",
+          "excerpt": "not in a mean way, but the day-to-day-because-its-your-job way\n\nsay, of a police officer announcing to a son his father died, to a wife his husband passed, or worse, to a parent their child is gone\n\nbut also, in the you-suddenly-need-to-do-it-because-life\n\nhttps://t.co/x74Augg7ce",
+          "source_document_id": "1977302185709834351",
+          "timestamp": "2025-10-12T09:15:52+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1977302185709834351",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: need, something, still, feel."
+        },
+        {
+          "id": "art_a441f23678d0",
+          "title": "Need receipt from 2022-12-12",
+          "excerpt": "@visakanv Yep, been having this thought regularly, as well as a variant:\n\nReality is “denser“ than fiction: a bit like real numbers vs integers.\n\nMostly because when I write certain stories I’ve lived through, there’s so much strange stuff I need to leave out.",
+          "source_document_id": "1602207725265555456",
+          "timestamp": "2022-12-12T07:44:23+00:00",
+          "url": "https://x.com/deeperhumanloop/status/1602207725265555456",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: need, something, still, feel."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_f8024fd3c91b",
+      "proof_score": 0.792,
+      "mass": 22.838,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
